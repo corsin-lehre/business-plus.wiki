@@ -1,6 +1,6 @@
 # Hier prüfen wir, ob wir die Lernziele erreicht haben
 Alle erreichten Ziele sind mit einem "✔️" gekennzeichnet.
-Ausserdem können wir Stolz sagen, dass wir unserer Meinung nach alle Lernziele erreicht haben.
+Wir können Stolz sagen, dass wir unserer Meinung nach alle Lernziele erreicht haben.
 ## 1 ✔️
 ### 1.7 ✔️
 Ich kann die Tasks zu einer User-Story identifizieren und aussagekräftig formulieren
