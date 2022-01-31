@@ -7,7 +7,7 @@ Ich kann die Tasks zu einer User-Story identifizieren und aussagekräftig formul
 Ich kann Tasks aus dem Sprint-Backlog aktiv bearbeiten. (Umsetzen, Definition of Done entwerfen, erweitern und anwenden, Status im Board nachführen)
 * Siehe Scrum-Board im Abschnitt Projects
 
-## 2
+## 2 ✔️
 ### 2.1 ✔️
 Ich kann in einem Agilen Softwareentwicklungsprozess User-Stories zielgerecht realisieren.
 * Es wurden nicht so viele Umgesetzt, jedoch ein paar (implementiereung JSON-Server, Startseite etc.)
