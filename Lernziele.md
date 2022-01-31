@@ -20,11 +20,13 @@ Ich kenne die wichtigsten Faktoren bei der Präsentation einer Software-Erwiteru
 ### 4.3 ✔️
 Ich kann mein Team am Daily-Scrum offen, kurz und informativ nach dem Schema "Was gestern", "Was heute", "Impediments (Hindernisse)" über meine Tätigkeiten informieren.
 * Siehe Wiki -> Alle Abschnitte die ein DAtum als Titel haben
-### 4.4
+### 4.4 ✔️
 Ich kann das Inkrement(Ergebnis) eines Sprints kurz und effektiv Präsentieren. (Reduktion auf das Wesentliche, Überprüfung
 mittels Definition of Done)
+* Siehe Wiki -> 31.01.2022, nach den Daily-Notes
 ### 4.5
-Ich kann auf mindestens zwei Arten das Ergebnis eines Sprints reflektieren. (Was lief gut / Zeitleiste / Seestern/ Emotionale Trendlinie/Forscher..)
+Ich kann auf mindestens zwei Arten das Ergebnis eines Sprints reflektieren. (Was lief gut / Zeitleiste / Seestern/ Emotionale Trendlinie/Forscher..) ✔️
+* Siehe Wiki -> 31.01.2022, nach den Daily- (Wir haben die Seestern-Methode und die FFF-Methode benutzt)
 
 ## 5 ✔️
 ### 5.1 ✔️
