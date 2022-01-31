@@ -30,7 +30,7 @@ mittels Definition of Done)
 * Siehe Wiki -> 31.01.2022, nach den Daily-Notes
 ### 4.5 ✔️
 Ich kann auf mindestens zwei Arten das Ergebnis eines Sprints reflektieren. (Was lief gut / Zeitleiste / Seestern/ Emotionale Trendlinie/Forscher..)
-* Siehe Wiki -> 31.01.2022, nach den Daily- (Wir haben die Seestern-Methode und die FFF-Methode benutzt)
+* Siehe Wiki -> Sprint Review
 
 ## 5 ✔️
 ### 5.1 ✔️
