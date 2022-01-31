@@ -1,5 +1,5 @@
 # Welcome to the business-plus wiki!
-Hier werden die Dailys und die Spring-Planung notiert
+In diesem Wiki werden die Dailies, erreichte Lernziele und die Sprint-Reflexion notiert.
 
 ## Kleine Beschreibung / Eigene Reflexion zu unserem Projekt
 Wir haben beide in diesem Projekt neue Dinge gelernt und neue Technologien angewendet, sowie auch mit neuen Strategieen zur Planung eines Projektes gearbeitet. Wir haben beide wertvoll Erfahrungen gemacht und sicher Dinge gelernt, die wir in Zukunft wieder verwenden können.
