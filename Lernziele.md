@@ -13,8 +13,9 @@ Ich kann in einem Agilen Softwareentwicklungsprozess User-Stories zielgerecht re
 * Es wurden nicht so viele Umgesetzt, jedoch ein paar (implementiereung JSON-Server, Startseite etc.)
 ### 2.2
 Ich kann für meine Softwareerweiterungen und Änderungen Unit-Tests für Klassen und Komponenten programmieren.
-### 2.7
+### 2.7 ✔️
 Ich kenne die wichtigsten Faktoren bei der Präsentation einer Software-Erwiterung in einem Agilen Softwareentwicklungsprozess und kann eine Präsentation vorbereiten und durchführen.
+* Wir haben alle Dailies im Wiki dokumentiert
 
 ## 4 ✔️
 ### 4.3 ✔️
